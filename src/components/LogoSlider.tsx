@@ -6,6 +6,7 @@ const logos = [
   { name: "One Ticket Left", src: "/logo-one-ticket-left-t.png", height: 48 },
   { name: "Inholland Hogeschool", src: "/logo-inholland-t.png", height: 31 },
   { name: "Go and Tell", src: "/logo-go-and-tell-t.png", height: 50 },
+  { name: "DPG Media", src: "/logo-dpg-media-t.png", height: 48 },
   { name: "Denk Producties", src: "/logo-denk-producties-t.png", height: 49 },
   { name: "Fairspace", src: "/logo-fairspace-t.png", height: 56 },
   { name: "TGB", src: "/logo-tgb-t.png", height: 50 },
@@ -16,7 +17,6 @@ const logos = [
   { name: "EO", src: "/logo-eo-t.png", height: 42 },
   { name: "Hour of Power", src: "/logo-hour-of-power-t.png", height: 50 },
   { name: "Stichting Diversiteitsland", src: "/logo-diversiteitsland-t.png", height: 32 },
-  { name: "DPG Media", src: "/logo-dpg-media-t.png", height: 48 },
 ];
 
 interface LogoSliderProps {
