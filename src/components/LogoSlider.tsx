@@ -16,6 +16,7 @@ const logos = [
   { name: "EO", src: "/logo-eo-t.png", height: 42 },
   { name: "Hour of Power", src: "/logo-hour-of-power-t.png", height: 50 },
   { name: "Stichting Diversiteitsland", src: "/logo-diversiteitsland-t.png", height: 32 },
+  { name: "DPG Media", src: "/logo-dpg-media-t.png", height: 48 },
 ];
 
 interface LogoSliderProps {

@@ -87,6 +87,23 @@ Als eventmanager op locatie zorgde ik dat de op- en afbouw strak verliep, dat de
     galleryCredits: ["Atacan Tutulmazay", "Atacan Tutulmazay", "Atacan Tutulmazay"]
   },
   {
+    id: 18,
+    slug: "margriet-libelle-winterfair-2026",
+    title: "Margriet & Libelle Winterfair 2026",
+    role: "Backstage- & Stagemanager",
+    client: "DPG Media",
+    impact: "Acht dagen lang het hoofdpodium van de Margriet & Libelle Winterfair in de Brabanthallen, met modeshows, bingo's, weggeefacties en optredens van onder andere Edsilia Rombley, Roxanne Hazes, John de Bever en Justin de Wildt.",
+    description: "Acht dagen lang werkte ik voor DPG Media mee aan de Margriet & Libelle Winterfair in de Brabanthallen. Als backstage- en stagemanager was ik verantwoordelijk voor alles rondom het hoofdpodium, en dat was een feest! Op het programma stonden modeshows, bingo's, weggeefacties en optredens van onder andere Edsilia Rombley, Roxanne Hazes, John de Bever en Justin de Wildt.",
+    image: "/winterfair.jpg",
+    year: "2026",
+    location: "Brabanthallen 's-Hertogenbosch",
+    gallery: [
+      "/winterfair-gallery-1.jpg",
+      "/winterfair-gallery-2.jpg",
+      "/winterfair-gallery-3.jpg"
+    ]
+  },
+  {
     id: 16,
     slug: "indische-buurt-run-2026",
     title: "Indische Buurt Run 2026",
