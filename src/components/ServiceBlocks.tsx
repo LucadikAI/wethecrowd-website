@@ -26,6 +26,7 @@ const logos = {
   ngsc: { src: "/logo-next-gen-security-t.png", name: "Next Gen Security Conference The Hague", height: 34 },
   gat: { src: "/logo-go-and-tell-t.png", name: "Go and Tell", height: 50 },
   denk: { src: "/logo-denk-producties-t.png", name: "DenkProducties", height: 49 },
+  dpg: { src: "/logo-dpg-media-t.png", name: "DPG Media", height: 44 },
 } as const;
 
 type LogoKey = keyof typeof logos;
@@ -55,6 +56,7 @@ const blocks: { rotate: number; marks: Mark[] }[] = [
     rotate: 1.5,
     marks: [
       { logos: ["otl", "eo"], project: "EO-Jongerendag", slug: "eo-jongerendag", role: "Artiestenbegeleider" },
+      { logos: ["dpg"], project: "Margriet & Libelle Winterfair 2026", slug: "margriet-libelle-winterfair-2026", role: "Backstagemanager" },
       { logos: ["che"], project: "CHE70 Festival", slug: "che70-festival", role: "Artiestenbegeleider" },
       { logos: ["tgb"], project: "Oud & Nieuw Utrecht", slug: "oud-en-nieuw-utrecht", role: "Artiestenbegeleider" },
       { logos: ["m410"], project: "The Paper Kites", slug: "the-paper-kites-tourcoordinatie", role: "Tourtransport coördinator" },
@@ -70,6 +72,7 @@ const blocks: { rotate: number; marks: Mark[] }[] = [
     rotate: 1.8,
     marks: [
       { logos: ["hop"], project: "Hour of Power Live", slug: "hour-of-power-live-2024", role: "Stagemanager" },
+      { logos: ["dpg"], project: "Margriet & Libelle Winterfair 2026", slug: "margriet-libelle-winterfair-2026", role: "Stagemanager" },
       { logos: ["otl"], project: "Crown Events", slug: "crown-events", role: "Stagemanager" },
       { logos: ["tgb"], project: "Nationale Viering van de Bevrijding", slug: "nationale-viering-bevrijding", role: "Assistent-stagemanager" },
       { logos: ["ngsc"], project: "Next Gen Security Conference", role: "Assistent-stagemanager" },
