@@ -93,7 +93,7 @@ Als eventmanager op locatie zorgde ik dat de op- en afbouw strak verliep, dat de
     role: "Backstage- & Stagemanager",
     client: "DPG Media",
     impact: "Acht dagen het hoofdpodium, met optredens van onder andere Edsilia Rombley, Roxanne Hazes, John de Bever en Justin de Wildt.",
-    description: "Acht dagen lang werkte ik voor DPG Media mee aan de Margriet & Libelle Winterfair in de Brabanthallen. Als backstage- en stagemanager was ik verantwoordelijk voor alles rondom het hoofdpodium, en dat was een feest! Op het programma stonden modeshows, bingo's, weggeefacties en optredens van onder andere Edsilia Rombley, Roxanne Hazes, John de Bever en Justin de Wildt.",
+    description: "Voor DPG Media was ik acht dagen lang backstage- en stagemanager van het Theater, het hoofdpodium van de Margriet & Libelle Winterfair in de Brabanthallen. Ik was het aanspreekpunt backstage: artiesten en gasten naar het podium brengen en weer ophalen, en via de portofoon schakelen met de techniek, zodat elk programmaonderdeel op tijd begon. Op het programma stonden modeshows, bingo's, weggeefacties en optredens van onder andere Edsilia Rombley, Roxanne Hazes, John de Bever en Justin de Wildt. Acht dagen vol afwisseling, en dat was een feest!",
     image: "/winterfair.jpg",
     year: "2026",
     location: "Brabanthallen 's-Hertogenbosch",
