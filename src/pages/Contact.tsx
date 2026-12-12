@@ -46,35 +46,35 @@ export default function Contact() {
 
             <div className="space-y-8">
               <div className="flex items-center gap-6 group">
-                <div className="w-14 h-14 rounded-2xl bg-gray-100 flex items-center justify-center group-hover:bg-brand-accent group-hover:text-white transition-colors">
+                <div className="w-14 h-14 rounded-2xl bg-gray-100 flex items-center justify-center group-hover:bg-brand-accent group-hover:text-black transition-colors">
                   <Mail className="w-6 h-6" />
                 </div>
                 <div>
                   <p className="text-sm text-gray-500 font-bold uppercase tracking-widest">Email</p>
-                  <a href="mailto:luca@wethecrowd.nl" className="text-xl font-bold hover:text-brand-accent transition-colors">luca@wethecrowd.nl</a>
+                  <a href="mailto:luca@wethecrowd.nl" className="text-xl font-bold hover:text-brand-deep transition-colors">luca@wethecrowd.nl</a>
                 </div>
               </div>
               <div className="flex items-center gap-6 group">
-                <div className="w-14 h-14 rounded-2xl bg-gray-100 flex items-center justify-center group-hover:bg-brand-accent group-hover:text-white transition-colors">
+                <div className="w-14 h-14 rounded-2xl bg-gray-100 flex items-center justify-center group-hover:bg-brand-accent group-hover:text-black transition-colors">
                   <Phone className="w-6 h-6" />
                 </div>
                 <div>
                   <p className="text-sm text-gray-500 font-bold uppercase tracking-widest">Telefoon</p>
-                  <a href="tel:+31646964338" className="text-xl font-bold hover:text-brand-accent transition-colors">+31 6 46 96 43 38</a>
+                  <a href="tel:+31646964338" className="text-xl font-bold hover:text-brand-deep transition-colors">+31 6 46 96 43 38</a>
                 </div>
               </div>
               <div className="flex items-center gap-6 group">
-                <div className="w-14 h-14 rounded-2xl bg-gray-100 flex items-center justify-center group-hover:bg-brand-accent group-hover:text-white transition-colors">
+                <div className="w-14 h-14 rounded-2xl bg-gray-100 flex items-center justify-center group-hover:bg-brand-accent group-hover:text-black transition-colors">
                   <Linkedin className="w-6 h-6" />
                 </div>
                 <div>
                   <p className="text-sm text-gray-500 font-bold uppercase tracking-widest">LinkedIn</p>
-                  <a href="https://www.linkedin.com/in/luca-dik-78390b1b5/" target="_blank" rel="noopener noreferrer" className="text-xl font-bold hover:text-brand-accent transition-colors">Luca Dik</a>
+                  <a href="https://www.linkedin.com/in/luca-dik-78390b1b5/" target="_blank" rel="noopener noreferrer" className="text-xl font-bold hover:text-brand-deep transition-colors">Luca Dik</a>
                 </div>
               </div>
             </div>
 
-            <p className="mt-12 text-brand-accent font-bold text-lg">
+            <p className="mt-12 text-brand-deep font-bold text-lg">
               Ik reageer binnen 24 uur.
             </p>
           </div>
@@ -88,7 +88,7 @@ export default function Contact() {
           >
             {status === "success" ? (
               <div className="flex flex-col items-center justify-center py-16 text-center gap-6">
-                <CircleCheck className="w-16 h-16 text-brand-accent" />
+                <CircleCheck className="w-16 h-16 text-brand-deep" />
                 <h3 className="text-2xl font-bold">Bericht verzonden!</h3>
                 <p className="text-gray-500">Ik neem zo snel mogelijk contact met je op. Tot snel!</p>
               </div>
@@ -138,7 +138,7 @@ export default function Contact() {
                 </div>
                 <div className="space-y-2">
                   <label className="text-sm font-bold uppercase tracking-widest text-gray-500 ml-2">
-                    Telefoonnummer <span className="text-gray-300 normal-case tracking-normal font-normal">(optioneel)</span>
+                    Telefoonnummer <span className="text-gray-500 normal-case tracking-normal font-normal">(optioneel)</span>
                   </label>
                   <input
                     type="tel"
@@ -166,7 +166,7 @@ export default function Contact() {
                   whileHover={{ scale: 1.02 }}
                   whileTap={{ scale: 0.99 }}
                   transition={{ type: "spring", stiffness: 400, damping: 17 }}
-                  className="w-full py-5 bg-brand-accent text-white rounded-2xl font-bold text-lg flex items-center justify-center gap-3 hover:brightness-90 transition-colors group disabled:opacity-60 disabled:cursor-not-allowed"
+                  className="w-full py-5 bg-brand-accent text-black rounded-2xl font-bold text-lg flex items-center justify-center gap-3 hover:brightness-90 transition-colors group disabled:opacity-60 disabled:cursor-not-allowed"
                 >
                   {status === "sending" ? "Versturen..." : "Verstuur bericht"}
                   <Send className="w-5 h-5 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />

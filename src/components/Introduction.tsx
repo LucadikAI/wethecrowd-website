@@ -72,15 +72,15 @@ export default function Introduction() {
               Ik werk al jaren achter de schermen van festivals, concerten en grote producties. Wat mij drijft is dat moment waarop alles samenkomt: de techniek klopt, de artiest staat er, het publiek gaat erin mee en de timing zit goed.
             </p>
             <p>
-              Ik beweeg graag tussen het creatieve en het praktische. Niet alleen meedenken over het concept, maar ook zorgen dat het op de dag zelf klopt; van tijdlijn tot beleving. Dat is waar ik het verschil wil maken.
+              Ik beweeg graag tussen het creatieve en het praktische. Niet alleen meedenken over het concept, maar ook zorgen dat het op de dag zelf klopt; van tijdlijn tot de laatste cue. Dat is waar ik het verschil wil maken.
             </p>
           </div>
           <Link
             to="/over-luca"
-            className="inline-flex items-center gap-2 text-black font-bold text-lg group"
+            className="inline-flex min-h-11 items-center gap-2 text-black font-bold text-lg group"
           >
             Meer over mij
-            <div className="w-10 h-10 rounded-full bg-brand-accent text-white flex items-center justify-center group-hover:translate-x-2 transition-transform">
+            <div className="w-11 h-11 rounded-full bg-brand-accent text-black flex items-center justify-center group-hover:translate-x-2 transition-transform">
               <ArrowRight className="w-5 h-5" />
             </div>
           </Link>

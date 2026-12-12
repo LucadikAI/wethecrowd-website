@@ -29,7 +29,7 @@ export default function ProjectDetail() {
         {/* Back Button */}
         <Link 
           to="/projecten" 
-          className="inline-flex items-center gap-2 text-gray-500 hover:text-brand-accent transition-colors mb-12 group"
+          className="inline-flex items-center gap-2 text-gray-500 hover:text-brand-deep transition-colors mb-12 group"
         >
           <ArrowLeft className="w-5 h-5 group-hover:-translate-x-1 transition-transform" />
           Terug naar projecten
@@ -38,7 +38,7 @@ export default function ProjectDetail() {
         {/* Hero Section */}
         <div className="grid lg:grid-cols-2 gap-16 mb-24 items-start">
           <div>
-            <span className="text-sm font-bold tracking-widest uppercase text-brand-accent mb-4 block">
+            <span className="text-lg font-semibold text-brand-deep mb-3 block">
               {project.role}
             </span>
             <h1 className="text-5xl md:text-7xl font-bold mb-8 leading-tight">
@@ -50,29 +50,29 @@ export default function ProjectDetail() {
             
             <div className="grid grid-cols-2 gap-8 py-8 border-y border-gray-100 mb-12">
               <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-full bg-gray-50 flex items-center justify-center text-brand-accent">
+                <div className="w-10 h-10 rounded-full bg-gray-50 flex items-center justify-center text-brand-deep">
                   <User className="w-5 h-5" />
                 </div>
                 <div>
-                  <p className="text-xs text-gray-400 uppercase font-bold">Opdrachtgever</p>
+                  <p className="text-xs text-gray-500 uppercase font-bold">Opdrachtgever</p>
                   <p className="font-bold">{project.client}</p>
                 </div>
               </div>
               <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-full bg-gray-50 flex items-center justify-center text-brand-accent">
+                <div className="w-10 h-10 rounded-full bg-gray-50 flex items-center justify-center text-brand-deep">
                   <Calendar className="w-5 h-5" />
                 </div>
                 <div>
-                  <p className="text-xs text-gray-400 uppercase font-bold">Jaar</p>
+                  <p className="text-xs text-gray-500 uppercase font-bold">Jaar</p>
                   <p className="font-bold">{project.year}</p>
                 </div>
               </div>
               <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-full bg-gray-50 flex items-center justify-center text-brand-accent">
+                <div className="w-10 h-10 rounded-full bg-gray-50 flex items-center justify-center text-brand-deep">
                   <MapPin className="w-5 h-5" />
                 </div>
                 <div>
-                  <p className="text-xs text-gray-400 uppercase font-bold">Locatie</p>
+                  <p className="text-xs text-gray-500 uppercase font-bold">Locatie</p>
                   <p className="font-bold">{project.location}</p>
                 </div>
               </div>
@@ -87,7 +87,7 @@ export default function ProjectDetail() {
               referrerPolicy="no-referrer"
             />
             {project.photoCredit && (
-              <span className="absolute bottom-2 left-3 text-[10px] text-gray-400/80 font-medium z-10 select-none">© {project.photoCredit}</span>
+              <span className="absolute bottom-2 left-3 text-xs text-gray-400/80 font-medium z-10 select-none">© {project.photoCredit}</span>
             )}
           </div>
         </div>
@@ -127,7 +127,7 @@ export default function ProjectDetail() {
                     referrerPolicy="no-referrer"
                   />
                   {project.galleryCredits?.[i] && (
-                    <span className="absolute bottom-2 left-3 text-[10px] text-gray-400/80 font-medium z-10 select-none">© {project.galleryCredits[i]}</span>
+                    <span className="absolute bottom-2 left-3 text-xs text-gray-400/80 font-medium z-10 select-none">© {project.galleryCredits[i]}</span>
                   )}
                 </div>
               ))}
@@ -136,11 +136,11 @@ export default function ProjectDetail() {
         )}
 
         {/* CTA Section */}
-        <div className="bg-brand-accent text-white p-12 md:p-20 rounded-[3rem] text-center">
+        <div className="bg-brand-accent text-black p-12 md:p-20 rounded-[3rem] text-center">
           <h2 className="text-4xl md:text-5xl font-bold mb-8">Ook zo'n impact maken?</h2>
           <Link 
             to="/contact" 
-            className="inline-flex items-center gap-3 px-10 py-5 bg-white text-brand-accent rounded-full font-bold text-xl hover:scale-105 transition-transform"
+            className="inline-flex items-center gap-3 px-10 py-5 bg-white text-brand-deep rounded-full font-bold text-xl hover:scale-105 transition-transform"
           >
             Laten we kennismaken
           </Link>

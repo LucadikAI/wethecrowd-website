@@ -68,10 +68,7 @@ export default function ServiceFlow() {
   return (
     <section className="bg-white pt-6 pb-20">
       <div className="container mx-auto px-6">
-        {/* Label */}
-        <p className="mb-10 text-xs font-semibold uppercase tracking-[0.25em] text-gray-400">
-          hulp nodig bij:
-        </p>
+        <h2 className="mb-10 text-2xl md:text-3xl font-bold">Waar ik je mee help</h2>
 
         {/* ── Desktop: horizontale flow ── */}
         <div className="hidden md:block relative">
@@ -173,18 +170,6 @@ export default function ServiceFlow() {
                         className="mt-4 rounded-2xl overflow-hidden relative"
                       >
                         <div className="absolute inset-0 bg-gray-950" />
-                        <motion.div
-                          animate={{ x: [0, 42, -18, 0], y: [0, -28, 18, 0] }}
-                          transition={{ duration: 9, repeat: Infinity, ease: "easeInOut" }}
-                          className="absolute rounded-full blur-[60px] pointer-events-none"
-                          style={{ background: `radial-gradient(circle, ${item.palette[0]}, transparent)`, width: "70%", height: "150%", top: "-25%", left: "0%" }}
-                        />
-                        <motion.div
-                          animate={{ x: [0, -32, 28, 0], y: [0, 22, -22, 0] }}
-                          transition={{ duration: 11, repeat: Infinity, ease: "easeInOut" }}
-                          className="absolute rounded-full blur-[50px] pointer-events-none"
-                          style={{ background: `radial-gradient(circle, ${item.palette[1]}, transparent)`, width: "55%", height: "130%", top: "5%", right: "0%" }}
-                        />
                         <div className="relative z-10 px-6 py-6">
                           <h4 className="text-base font-bold text-white mb-2">{item.title}</h4>
                           <p className="text-white/75 text-sm leading-relaxed mb-4">{item.detail}</p>
@@ -219,24 +204,6 @@ export default function ServiceFlow() {
               onMouseLeave={leave}
             >
               <div className="absolute inset-0 bg-gray-950" />
-              <motion.div
-                animate={{ x: [0, 42, -18, 0], y: [0, -28, 18, 0] }}
-                transition={{ duration: 9, repeat: Infinity, ease: "easeInOut" }}
-                className="absolute rounded-full blur-[90px]"
-                style={{ background: `radial-gradient(circle, ${activeItem.palette[0]}, transparent)`, width: "55%", height: "160%", top: "-30%", left: "0%" }}
-              />
-              <motion.div
-                animate={{ x: [0, -32, 28, 0], y: [0, 22, -22, 0] }}
-                transition={{ duration: 11, repeat: Infinity, ease: "easeInOut" }}
-                className="absolute rounded-full blur-[80px]"
-                style={{ background: `radial-gradient(circle, ${activeItem.palette[1]}, transparent)`, width: "50%", height: "140%", top: "5%", right: "0%" }}
-              />
-              <motion.div
-                animate={{ x: [0, 18, -28, 0], y: [0, -14, 22, 0] }}
-                transition={{ duration: 13, repeat: Infinity, ease: "easeInOut" }}
-                className="absolute rounded-full blur-[70px]"
-                style={{ background: `radial-gradient(circle, ${activeItem.palette[2]}, transparent)`, width: "45%", height: "110%", bottom: "-10%", left: "28%" }}
-              />
               <div className="relative z-10 h-full flex flex-col justify-center px-14 py-0">
                 <h4 className="text-2xl font-bold text-white mb-3">{activeItem.title}</h4>
                 <p className="text-white/75 text-base leading-relaxed mb-6">{activeItem.detail}</p>

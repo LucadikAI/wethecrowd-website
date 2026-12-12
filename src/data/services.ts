@@ -39,11 +39,11 @@ export const services: Service[] = [
   {
     title: "Stage­management",
     image: "/dienst-stagemanagement.jpg",
-    description: "Op de vloer draait alles om timing en overzicht. Als stagemanager bewaak ik de planning, stuur ik crew aan en zorg ik dat wissels, cues en technische momenten naadloos in elkaar overlopen. Ik creëer rust backstage zodat het op het podium klopt."
+    description: "Op de vloer draait alles om timing en overzicht. Als stagemanager bewaak ik de planning, stuur ik crew aan en zorg ik dat wissels, cues en technische momenten op de seconde in elkaar overlopen. Ik creëer rust backstage zodat het op het podium klopt."
   },
   {
     title: "Showcalling",
     image: "/dienst-showcalling.jpg",
-    description: "Tijdens de show houd ik het totaaloverzicht. Ik geef cues aan licht, geluid, video en artiesten en zorg dat het programma exact volgens planning verloopt. Strak waar het moet, flexibel waar het kan. Zodat publiek en performers een vloeiende, professionele beleving ervaren."
+    description: "Tijdens de show houd ik het totaaloverzicht. Ik geef cues aan licht, geluid, video en artiesten en zorg dat het programma exact volgens planning verloopt. Strak waar het moet, flexibel waar het kan. Zodat het publiek geen gat in het programma ziet en performers precies weten wanneer ze op moeten."
   }
 ];

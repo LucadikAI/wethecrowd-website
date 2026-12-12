@@ -33,7 +33,7 @@ export default function LogoSlider({ showTitle = true }: LogoSliderProps) {
     <section className="bg-white py-16">
       {showTitle && (
         <div className="container mx-auto mb-6 px-6">
-          <p className="text-center text-sm font-bold uppercase tracking-[0.2em] text-gray-400">
+          <p className="text-center text-base font-semibold text-gray-600">
             Opdrachtgevers
           </p>
         </div>

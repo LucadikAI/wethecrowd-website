@@ -17,10 +17,10 @@ export default function Footer() {
               Creatieve oplossingen. Strakke uitvoering. Blijvende impact.
             </p>
             <div className="flex gap-4">
-              <a href="https://www.linkedin.com/in/luca-dik-78390b1b5/" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-brand-accent transition-colors">
+              <a href="https://www.linkedin.com/in/luca-dik-78390b1b5/" target="_blank" rel="noopener noreferrer" className="w-11 h-11 rounded-full bg-white/10 flex items-center justify-center hover:bg-brand-accent hover:text-black transition-colors">
                 <Linkedin className="w-5 h-5" />
               </a>
-              <a href="mailto:luca@wethecrowd.nl" className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-brand-accent transition-colors">
+              <a href="mailto:luca@wethecrowd.nl" className="w-11 h-11 rounded-full bg-white/10 flex items-center justify-center hover:bg-brand-accent hover:text-black transition-colors">
                 <Mail className="w-5 h-5" />
               </a>
             </div>
@@ -28,7 +28,7 @@ export default function Footer() {
 
           {/* Menu */}
           <div>
-            <h4 className="font-bold mb-6 uppercase text-xs tracking-widest text-gray-500">Menu</h4>
+            <h4 className="font-bold mb-6 uppercase text-xs tracking-widest text-gray-400">Menu</h4>
             <ul className="space-y-4">
               <li><Link to="/" className="text-gray-400 hover:text-white transition-colors">Home</Link></li>
               <li><Link to="/over-luca" className="text-gray-400 hover:text-white transition-colors">Over mij</Link></li>
@@ -41,7 +41,7 @@ export default function Footer() {
 
           {/* Contact */}
           <div>
-            <h4 className="font-bold mb-6 uppercase text-xs tracking-widest text-gray-500">Contact</h4>
+            <h4 className="font-bold mb-6 uppercase text-xs tracking-widest text-gray-400">Contact</h4>
             <ul className="space-y-4 text-gray-400">
               <li className="flex items-center gap-3 whitespace-nowrap">
                 <Mail className="w-4 h-4 shrink-0" />

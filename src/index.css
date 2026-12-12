@@ -32,15 +32,6 @@
   @apply bg-white/70 backdrop-blur-xl border border-white/20 shadow-xl;
 }
 
-.grid-bg {
-  background-image: radial-gradient(circle at 1px 1px, #e5e7eb 1px, transparent 0);
-  background-size: 40px 40px;
-}
-
-.glow-text {
-  text-shadow: 0 0 20px rgba(30, 164, 242, 0.3);
-}
-
 .floating-pill {
   @apply fixed top-6 left-1/2 -translate-x-1/2 z-50 px-6 py-3 bg-white/80 backdrop-blur-md border border-gray-100 rounded-full shadow-lg flex items-center gap-8;
 }
@@ -218,5 +209,18 @@
     --open-pad-b: 36px;
     --open-title: 20px;
     --open-text: 14px;
+  }
+}
+
+/* Tikvlakken van minimaal 44 px op touchscreens (Unvibe-audit 12/12/2026). */
+@media (pointer: coarse) {
+  footer li > a,
+  footer .flex.gap-8 > a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+  footer ul.space-y-4 > :not(:last-child) {
+    margin-bottom: 0;
   }
 }

@@ -92,7 +92,7 @@ export default function FeaturedProjects() {
           >
             <Link
               to="/projecten"
-              className="text-brand-accent font-bold flex items-center gap-2 group"
+              className="text-brand-deep font-bold flex min-h-11 items-center gap-2 group"
             >
               Bekijk alle projecten
               <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
@@ -136,15 +136,8 @@ export default function FeaturedProjects() {
                 <div aria-hidden="true" className="absolute inset-0 md:hidden" style={{ background: SPOT_SHADE_MOBILE }} />
                 <div aria-hidden="true" className="absolute inset-0 hidden md:block" style={{ background: SPOT_SHADE }} />
 
-                <span
-                  aria-hidden="true"
-                  className="absolute right-5 top-4 md:right-10 md:top-7 font-display font-bold leading-none tracking-[-0.05em] text-white/[.14] text-[64px] md:text-[length:clamp(80px,12vw,160px)]"
-                >
-                  {String(i + 1).padStart(2, "0")}
-                </span>
-
                 {project.photoCredit && (
-                  <span className="absolute bottom-3 right-5 select-none text-[10px] font-medium text-white/45">
+                  <span className="absolute bottom-3 right-5 select-none text-xs font-medium text-white/45">
                     © {project.photoCredit}
                   </span>
                 )}
@@ -154,9 +147,9 @@ export default function FeaturedProjects() {
                     isActive ? "translate-y-0 opacity-100" : "translate-y-3 opacity-0"
                   }`}
                 >
-                  <p className="text-[11px] uppercase tracking-[0.14em]">
+                  <p className="text-xs uppercase tracking-[0.14em]">
                     <span className="font-bold text-brand-glacier">{project.role}</span>{" "}
-                    <span className="font-medium text-white/60">· {project.client}</span>
+                    <span className="font-medium text-white/70">voor {project.client}</span>
                   </p>
                   <h3 className="mt-3 mb-3.5 font-bold leading-[1.05] text-[28px] [hyphens:manual] [text-wrap:balance] md:leading-none md:text-[length:clamp(30px,3.4vw,50px)]">
                     {project.title}
@@ -165,7 +158,7 @@ export default function FeaturedProjects() {
                   <Link
                     to={`/projecten/${project.slug}`}
                     tabIndex={isActive ? 0 : -1}
-                    className="group/link inline-flex items-center gap-2 text-[15px] font-bold text-white outline-offset-4 focus-visible:outline-3 focus-visible:outline-brand-accent"
+                    className="group/link inline-flex min-h-11 items-center gap-2 text-[15px] font-bold text-white outline-offset-4 focus-visible:outline-3 focus-visible:outline-brand-accent"
                   >
                     Bekijk project
                     <ArrowRight className="h-4 w-4 transition-transform group-hover/link:translate-x-1" />
@@ -200,15 +193,6 @@ export default function FeaturedProjects() {
                   referrerPolicy="no-referrer"
                   className="h-full w-full object-cover"
                 />
-                {/* Op de telefoon zijn de thumbnails te klein voor een titel: daar
-                    alleen het nummer, de titel staat al groot in de spot. */}
-                <span
-                  aria-hidden="true"
-                  className="absolute inset-0 flex items-center justify-center bg-black/25 font-display text-[15px] font-bold text-white md:hidden"
-                  style={{ textShadow: "0 1px 6px rgba(0,0,0,.6)" }}
-                >
-                  {String(i + 1).padStart(2, "0")}
-                </span>
                 <span
                   className="absolute bottom-2.5 left-3 right-3 hidden text-left text-[12px] font-bold text-white md:block"
                   style={{ textShadow: "0 1px 6px rgba(0,0,0,.6)" }}

@@ -310,11 +310,11 @@ export default function ServiceCards() {
         className="flex flex-col items-center gap-2 px-[6vw] text-center"
       >
         <h2 className="text-[length:clamp(40px,5.6vw,76px)] leading-none tracking-[-0.03em]">
-          Dit doe ik <span className="text-brand-accent">graag</span>
+          Dit doe ik <span className="text-brand-deep">graag</span>
         </h2>
         <Link
           to={SERVICES_PATH}
-          className="group inline-flex items-center gap-2 text-[15px] font-bold text-brand-accent"
+          className="group inline-flex min-h-11 items-center gap-2 text-[15px] font-bold text-brand-deep"
         >
           Bekijk alle diensten
           <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
@@ -402,7 +402,7 @@ export default function ServiceCards() {
                       aria-expanded={isOpen}
                       aria-labelledby={titleId}
                       aria-describedby={isOpen ? descId : undefined}
-                      className="absolute inset-0 z-0 cursor-pointer rounded-[22px] outline-none"
+                      className="absolute inset-0 z-0 cursor-pointer rounded-[22px] outline-none focus-visible:outline-3 focus-visible:outline-offset-4 focus-visible:outline-black"
                     />
 
                     <div className="pointer-events-none absolute inset-0 z-[1]">
@@ -415,7 +415,7 @@ export default function ServiceCards() {
                           className="absolute inset-0 h-full w-full object-cover motion-safe:transition-transform motion-safe:duration-700 motion-safe:group-hover:scale-[1.04]"
                         />
                       ) : (
-                        <div className="absolute inset-0 grid place-items-center bg-linear-160 from-brand-accent to-brand-deep text-[13px] font-semibold uppercase tracking-[0.08em] text-white/60">
+                        <div className="absolute inset-0 grid place-items-center bg-brand-deep text-[13px] font-semibold uppercase tracking-[0.08em] text-white/80">
                           foto volgt
                         </div>
                       )}
@@ -426,10 +426,6 @@ export default function ServiceCards() {
                         className="absolute inset-0 transition-[background] duration-500 motion-reduce:transition-none"
                         style={{ background: isOpen ? SHADE_OPEN : SHADE_CLOSED }}
                       />
-
-                      <span className="absolute left-4 top-[14px] z-[1] rounded-full bg-black/35 px-[9px] py-[5px] font-display text-[11px] font-bold uppercase tracking-[0.14em] text-white backdrop-blur-[6px]">
-                        {String(i + 1).padStart(2, "0")}
-                      </span>
 
                       {/* Tekst staat op de foto; de 76px onderpadding houdt hem boven de bergen.
                           Rechts komt de overlap er nog bij: de volgende kaart ligt over deze heen,
@@ -469,7 +465,7 @@ export default function ServiceCards() {
                           aria-hidden={!isOpen}
                           onClick={onCtaClick}
                           className={`inline-flex shrink-0 items-center gap-2 self-start overflow-hidden text-sm font-bold text-white [transition:max-height_.5s,opacity_.35s_.1s] motion-reduce:transition-none ${
-                            isOpen ? "pointer-events-auto max-h-[240px] opacity-100" : "pointer-events-none max-h-0 opacity-0"
+                            isOpen ? "pointer-events-auto max-h-[240px] min-h-11 opacity-100" : "pointer-events-none max-h-0 opacity-0"
                           }`}
                         >
                           {card.cta}
@@ -496,9 +492,6 @@ export default function ServiceCards() {
         <Mountains className="absolute inset-x-0 bottom-0 z-10 h-(--mountain-h)" />
       </div>
 
-      {/* Overgang naar wit: de opdrachtgeversbalk hoort op een witte achtergrond
-          te staan, dus het blauw van de bergen lost hier op in wit. */}
-      <div aria-hidden="true" className="h-[90px] bg-linear-to-b from-brand-accent to-white" />
     </section>
   );
 }

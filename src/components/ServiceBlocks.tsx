@@ -191,9 +191,7 @@ export default function ServiceBlocks() {
                   transformOrigin: "50% 100%",
                   // IJsblauw in plaats van het diepe blauw: zonder kader om de
                   // logo's heeft elk logo een lichte ondergrond nodig.
-                  background: ice
-                    ? "linear-gradient(160deg, #eaf7fe, #d6eefc 60%, #c3e6fb)"
-                    : undefined,
+                  background: ice ? "#e0f4fd" : undefined,
                 }}
               >
                 <div className="relative min-h-[260px] overflow-hidden min-[900px]:min-h-0">
@@ -209,14 +207,6 @@ export default function ServiceBlocks() {
                 </div>
 
                 <div className="flex flex-col gap-[18px] px-7 py-10 min-[900px]:px-[60px] min-[900px]:pt-[56px] min-[900px]:pb-[52px]">
-                  <span
-                    className={`font-display text-[12px] font-bold tracking-[0.16em] ${
-                      ice ? "text-brand-deep" : "text-brand-accent"
-                    }`}
-                  >
-                    {String(i + 1).padStart(2, "0")}
-                  </span>
-
                   <h2 className="text-[length:clamp(36px,4.2vw,62px)] leading-[0.98] tracking-[-0.03em]">
                     {service.title}
                   </h2>
@@ -231,8 +221,8 @@ export default function ServiceBlocks() {
 
                   <div className="orbit">
                     <span
-                      className={`absolute left-0 top-0 text-[10px] font-bold uppercase tracking-[0.2em] ${
-                        ice ? "text-[#6f8598]" : "text-gray-400"
+                      className={`absolute left-0 top-0 text-xs font-bold uppercase tracking-[0.2em] ${
+                        ice ? "text-gray-600" : "text-gray-500"
                       }`}
                     >
                       Deed ik voor o.a.
@@ -252,7 +242,7 @@ export default function ServiceBlocks() {
                   <Link
                     to="/contact"
                     className={`inline-flex items-center gap-2 self-start font-bold outline-offset-4 focus-visible:outline-3 focus-visible:outline-brand-accent ${
-                      ice ? "text-brand-deep" : "text-brand-accent"
+                      ice ? "text-brand-deep" : "text-brand-deep"
                     }`}
                   >
                     Bespreek jouw event
@@ -321,7 +311,7 @@ function LogoMark({ mark, index, state, reduce }: {
         {mark.name ? (
           <span className="max-w-[190px] border-l-[3px] border-brand-accent pl-3 font-display text-[15px] font-bold leading-[1.15] tracking-[-0.01em]">
             {mark.name}
-            <small className="mt-[5px] block font-sans text-[10px] font-medium uppercase tracking-[0.14em] text-gray-400">
+            <small className="mt-[5px] block font-sans text-xs font-medium uppercase tracking-[0.14em] text-gray-500">
               {mark.role}
             </small>
           </span>
@@ -329,7 +319,7 @@ function LogoMark({ mark, index, state, reduce }: {
           mark.logos?.map((key, q) => (
             <span key={key} className="flex items-center gap-[14px]">
               {q > 0 && (
-                <span aria-hidden="true" className="font-display text-[13px] font-bold text-gray-400">
+                <span aria-hidden="true" className="font-display text-[13px] font-bold text-gray-500">
                   ×
                 </span>
               )}

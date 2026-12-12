@@ -101,14 +101,11 @@ function OnthuldPaneel() {
         className="absolute inset-0 bg-gradient-to-t from-brand-accent from-[42%] via-brand-accent/65 via-[52%] to-brand-accent/0 to-[68%]"
       />
 
-      <div className="absolute inset-x-0 bottom-0 flex flex-col gap-4 p-8 text-white lg:p-10">
-        <span className="font-display text-[11px] font-medium uppercase tracking-[0.2em] text-white/80">
-          {jubileum.paneel.eyebrow}
-        </span>
+      <div className="absolute inset-x-0 bottom-0 flex flex-col gap-4 p-8 text-black lg:p-10">
 
         <h2 className="text-2xl font-bold leading-tight lg:text-3xl">{jubileum.paneel.titel}</h2>
 
-        <p className="text-sm leading-relaxed text-white/85 lg:text-base">{jubileum.paneel.tekst}</p>
+        <p className="text-sm leading-relaxed text-black/80 lg:text-base">{jubileum.paneel.tekst}</p>
 
         <div className="pt-1">
           <motion.div
@@ -121,7 +118,7 @@ function OnthuldPaneel() {
               href={jubileum.site}
               target="_blank"
               rel="noopener noreferrer"
-              className="group inline-flex items-center gap-3 rounded-full bg-white px-6 py-3.5 text-sm font-bold text-brand-accent shadow-xl transition-colors hover:brightness-95"
+              className="group inline-flex items-center gap-3 rounded-full bg-white px-6 py-3.5 text-sm font-bold text-brand-deep shadow-xl transition-colors hover:brightness-95"
             >
               <span>{jubileum.paneel.knop}</span>
               <ExternalLink
@@ -146,9 +143,6 @@ function TekstPaneel({ className }: { className?: string }) {
       className={`flex h-full flex-col justify-between overflow-hidden bg-brand-primary p-10 text-white shadow-2xl lg:p-14 ${className ?? ""}`}
     >
       <div className="max-w-[520px] space-y-8">
-        <span className="font-display text-xs font-medium uppercase tracking-[0.2em] text-brand-accent">
-          {jubileum.eyebrow}
-        </span>
 
         {/* Geen <h1>: dit paneel staat twee keer in de DOM, één keer voor mobiel
             en één keer voor desktop. De echte H1 staat als sr-only kop boven de
@@ -158,7 +152,7 @@ function TekstPaneel({ className }: { className?: string }) {
           className="text-4xl font-bold leading-[1.05] tracking-tight lg:text-6xl"
         >
           {jubileum.titelDeel1}
-          <span className="inline-block rounded-2xl bg-brand-accent px-3 pb-1 text-white">
+          <span className="inline-block rounded-2xl bg-brand-accent px-3 pb-1 text-black">
             {jubileum.titelAccent}
           </span>
           {jubileum.titelDeel2}
@@ -185,7 +179,7 @@ function TekstPaneel({ className }: { className?: string }) {
           <span className="sr-only">Naar {jubileum.partnerLogoAlt}</span>
         </a>
 
-        <span className="hidden shrink-0 font-display text-[10px] font-medium uppercase tracking-[0.2em] text-white/40 sm:block">
+        <span className="hidden shrink-0 font-display text-xs font-medium uppercase tracking-[0.2em] text-white/60 sm:block">
           {jubileum.samenMet}
         </span>
       </div>
@@ -211,7 +205,7 @@ function ShowreelPaneel() {
           href={jubileum.site}
           target="_blank"
           rel="noopener noreferrer"
-          className="group absolute bottom-0 left-0 right-0 z-30 flex h-[56px] items-center justify-between bg-brand-accent px-8 font-display text-[11px] font-bold uppercase tracking-[0.2em] text-white transition-colors hover:brightness-110"
+          className="group absolute bottom-0 left-0 right-0 z-30 flex h-[56px] items-center justify-between bg-brand-accent px-8 font-display text-xs font-bold uppercase tracking-[0.2em] text-black transition-colors hover:brightness-110"
         >
           <span>{jubileum.balkTekst}</span>
           <ArrowRight
@@ -280,7 +274,7 @@ function VerticaleTicker() {
 
       <div className="relative w-full flex-1 overflow-hidden">
         <div className="animate-vertical-ticker absolute left-1/2 top-0 -translate-x-1/2">
-          <span className="block whitespace-nowrap font-display text-[9px] font-bold uppercase tracking-[0.2em] text-brand-accent [writing-mode:vertical-rl]">
+          <span className="block whitespace-nowrap font-display text-xs font-bold uppercase tracking-[0.2em] text-brand-accent [writing-mode:vertical-rl]">
             {reeks.map((index) => (
               <span key={index}>{jubileum.tickerTekst}&nbsp;&nbsp;</span>
             ))}

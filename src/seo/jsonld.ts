@@ -18,7 +18,7 @@ const diensten = [
   {
     naam: "Stagemanagement",
     omschrijving:
-      "Bewaken van de planning op de vloer, aansturen van crew en zorgen dat wissels, cues en technische momenten naadloos in elkaar overlopen.",
+      "Bewaken van de planning op de vloer, aansturen van crew en zorgen dat wissels, cues en technische momenten op de seconde in elkaar overlopen.",
   },
   {
     naam: "Showcalling",

@@ -52,19 +52,19 @@ export default function Projects() {
                             referrerPolicy="no-referrer"
                           />
                           <div className="absolute inset-0 bg-brand-accent/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
-                            <div className="w-16 h-16 rounded-full bg-white text-brand-accent flex items-center justify-center scale-75 group-hover:scale-100 transition-transform duration-500 shadow-xl">
+                            <div className="w-16 h-16 rounded-full bg-white text-brand-deep flex items-center justify-center scale-75 group-hover:scale-100 transition-transform duration-500 shadow-xl">
                               <ExternalLink className="w-6 h-6" />
                             </div>
                           </div>
                           {project.photoCredit && (
-                            <span className="absolute bottom-2 left-3 text-[10px] text-gray-400/80 font-medium z-10 select-none">© {project.photoCredit}</span>
+                            <span className="absolute bottom-2 left-3 text-xs text-gray-400/80 font-medium z-10 select-none">© {project.photoCredit}</span>
                           )}
                         </div>
                       </Link>
                       <div className="space-y-1">
-                        <p className="text-sm font-bold text-brand-accent uppercase tracking-wider">{project.role}</p>
-                        <p className="text-xs text-gray-400 uppercase tracking-wider font-medium">Opdrachtgever: {project.client}</p>
-                        <Link to={`/projecten/${project.slug}`} className="hover:text-brand-accent transition-colors">
+                        <p className="text-sm font-bold text-brand-deep uppercase tracking-wider">{project.role}</p>
+                        <p className="text-xs text-gray-500 uppercase tracking-wider font-medium">Opdrachtgever: {project.client}</p>
+                        <Link to={`/projecten/${project.slug}`} className="hover:text-brand-deep transition-colors">
                           <h3 className="text-2xl font-bold pt-1">{project.title}</h3>
                         </Link>
                         <p className="text-gray-600 italic">{project.impact}</p>
@@ -86,7 +86,7 @@ export default function Projects() {
           >
             <Link
               to="/contact"
-              className="px-10 py-4 bg-brand-accent text-white rounded-full font-bold hover:brightness-90 transition-colors inline-block"
+              className="px-10 py-4 bg-brand-accent text-black rounded-full font-bold hover:brightness-90 transition-colors inline-block"
             >
               Nieuw project starten
             </Link>

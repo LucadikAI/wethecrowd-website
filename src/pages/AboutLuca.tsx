@@ -14,7 +14,7 @@ const funFacts = [
 
 const springEnter = { type: "spring" as const, stiffness: 200, damping: 20 };
 
-const quoteWords = "Van festivals tot bedrijfsevenementen, als freelancer sta ik klaar voor uiteenlopende producties. Daar ben ik enthousiast over, omdat ik het leuk vind om momenten te creëren die mensen voor altijd bij zullen blijven. Ik combineer hard werken met creatief denken en daarmee hoop ik projecten naar een hoger niveau te tillen. Samen met jou.".split(' ');
+const quoteWords = "Van festivals tot bedrijfsevenementen, als freelancer sta ik klaar voor uiteenlopende producties. Daar ben ik enthousiast over, omdat ik het leuk vind om momenten te creëren die mensen voor altijd bij zullen blijven. Ik combineer hard werken met creatief denken en daarmee zorg ik dat een plan op de dag zelf ook echt staat. Samen met jou.".split(' ');
 
 const quote2Words = "Wat mij drijft? Het grotere plaatje. Ik word enthousiast van de strategische puzzel: creatieve vraagstukken oplossen, een sterke marketingstrategie neerzetten en alles laten kloppen binnen een bredere visie. Tegelijkertijd volg ik de nieuwste AI-ontwikkelingen in de evenementensector op de voet en denk ik graag actief mee over hoe jouw organisatie hier slim gebruik van kan maken.".split(' ');
 
@@ -214,9 +214,6 @@ function ManifestParagraph({ eyebrow, words, photoWords, openPhoto, dimmed, onOp
 
   return (
     <div className="mx-auto max-w-[1040px]">
-      <span className="mb-[22px] block text-[11px] font-bold uppercase tracking-[0.22em] text-gray-400">
-        {eyebrow}
-      </span>
       <p
         ref={paragraphRef}
         className="font-display font-semibold leading-[1.12] tracking-[-0.025em] text-[length:clamp(28px,3.7vw,56px)]"
@@ -386,7 +383,7 @@ export default function AboutLuca() {
               <div className={`absolute bottom-8 left-1/2 -translate-x-1/2 bg-white/20 backdrop-blur-md px-4 py-2 rounded-full text-white text-xs font-bold transition-opacity pointer-events-none group-hover:opacity-100 ${showChild ? "opacity-100" : "opacity-0"}`}>
                 Toen & Nu
               </div>
-              <span className={`absolute bottom-3 left-5 text-[10px] text-white/70 font-medium z-10 select-none transition-opacity duration-700 group-hover:opacity-0 ${showChild ? "opacity-0" : ""}`}>© Caitlin Sloot</span>
+              <span className={`absolute bottom-3 left-5 text-xs text-white/70 font-medium z-10 select-none transition-opacity duration-700 group-hover:opacity-0 ${showChild ? "opacity-0" : ""}`}>© Caitlin Sloot</span>
             </div>
           </motion.div>
 
@@ -450,7 +447,7 @@ export default function AboutLuca() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={springEnter}
-            className="text-center text-[10px] font-semibold uppercase tracking-[0.22em] text-gray-400 mb-10"
+            className="text-center text-3xl md:text-4xl font-bold text-black mb-10"
           >
             Meer over mij
           </motion.p>
@@ -534,11 +531,11 @@ export default function AboutLuca() {
                       className="absolute inset-0 rounded-[2rem] flex flex-col justify-center px-8 md:px-10 py-8 bg-[#f5f5f5]"
                       style={{ backfaceVisibility: 'hidden' }}
                     >
-                      <p className="text-sm font-semibold uppercase tracking-[0.14em] text-gray-400 leading-relaxed">
+                      <p className="text-sm font-semibold uppercase tracking-[0.14em] text-gray-600 leading-relaxed">
                         {fact.label}?
                       </p>
                       {isCenter && (
-                        <p className="mt-6 text-[10px] text-gray-300 font-medium tracking-wide">
+                        <p className="mt-6 text-xs text-gray-600 font-medium tracking-wide">
                           Hover of tik om te onthullen
                         </p>
                       )}
@@ -550,11 +547,10 @@ export default function AboutLuca() {
                       style={{
                         backfaceVisibility: 'hidden',
                         transform: 'rotateY(180deg)',
-                        background: 'linear-gradient(135deg, #1ea4f2 0%, #0d8fd8 55%, #0a7abf 100%)',
+                        background: '#0b6fb0',
                       }}
                     >
-                      <div className="absolute inset-0 rounded-[2rem] pointer-events-none" style={{ background: 'radial-gradient(ellipse at 15% 30%, rgba(255,255,255,0.18) 0%, transparent 60%)' }} />
-                      <p className="relative z-10 text-sm font-semibold uppercase tracking-[0.14em] text-white/60 leading-relaxed mb-5">
+                      <p className="relative z-10 text-sm font-semibold uppercase tracking-[0.14em] text-white/85 leading-relaxed mb-5">
                         {fact.label}
                       </p>
                       <p className="relative z-10 text-2xl md:text-3xl font-bold text-white leading-tight">

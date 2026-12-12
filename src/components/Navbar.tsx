@@ -57,7 +57,7 @@ export default function Navbar() {
               <Link
                 key={link.path}
                 to={link.path}
-                className={`text-sm font-semibold hover:text-brand-accent transition-colors ${location.pathname === link.path ? "text-brand-accent" : "text-gray-600"}`}
+                className={`text-sm font-semibold hover:text-brand-deep transition-colors ${location.pathname === link.path ? "text-brand-deep" : "text-gray-600"}`}
               >
                 {link.name}
               </Link>
@@ -66,7 +66,7 @@ export default function Navbar() {
         </div>
 
         {/* Mobile Toggle */}
-        <button className="md:hidden text-black" onClick={() => setIsOpen(!isOpen)}>
+        <button className="md:hidden text-black p-3 -m-3" aria-label={isOpen ? "Menu sluiten" : "Menu openen"} aria-expanded={isOpen} onClick={() => setIsOpen(!isOpen)}>
           {isOpen ? <X size={20} /> : <Menu size={20} />}
         </button>
       </div>
@@ -85,7 +85,7 @@ export default function Navbar() {
               <Link
                 key={link.path}
                 to={link.path}
-                className="text-2xl font-bold hover:text-brand-accent transition-colors"
+                className="text-2xl font-bold hover:text-brand-deep transition-colors"
               >
                 {link.name}
               </Link>

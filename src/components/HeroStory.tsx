@@ -161,7 +161,7 @@ function Phrase({
         style={{ x, y, scale, opacity }}
         className="whitespace-nowrap text-center font-bold uppercase leading-none tracking-tighter text-gray-900 text-[7vw] md:text-[6.5vw]"
       >
-        {chapter.lead} <span className="text-brand-accent">{chapter.accent}</span>
+        {chapter.lead} <span className="text-brand-deep">{chapter.accent}</span>
       </motion.p>
     </div>
   );
@@ -196,7 +196,7 @@ function MarqueeLine({
     const parts = text.split(new RegExp(`(${highlightWord})`, "gi"));
     return parts.map((part, k) =>
       part.toLowerCase() === highlightWord.toLowerCase() ? (
-        <span key={k} className="text-brand-accent">{part}</span>
+        <span key={k} className="text-brand-deep">{part}</span>
       ) : (
         part
       )
@@ -224,11 +224,10 @@ function MarqueeLine({
         className="flex text-[16vw] md:text-[7vw] font-bold uppercase tracking-tighter text-gray-900 leading-none"
       >
         {[...Array(COPIES)].map((_, copy) => (
-          <span key={copy} className="inline-block px-4">
+          <span key={copy} className="inline-block px-[0.4em]">
             <motion.span data-phrase style={{ opacity: line.copyOpacity[copy] }} className="inline-block">
               {renderText(copy)}
             </motion.span>
-            {" • "}
           </span>
         ))}
       </motion.div>
@@ -447,7 +446,7 @@ function StaticStory() {
       {chapters.map((chapter) => (
         <div key={chapter.accent}>
           <p className="mb-8 text-center font-bold uppercase leading-[0.9] tracking-tighter text-gray-900 text-[12vw] md:text-[7vw]">
-            {chapter.lead} <span className="text-brand-accent">{chapter.accent}</span>
+            {chapter.lead} <span className="text-brand-deep">{chapter.accent}</span>
           </p>
           <div className="grid gap-4 md:grid-cols-3">
             {chapter.photos.map((photo) => (

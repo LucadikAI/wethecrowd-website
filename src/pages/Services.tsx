@@ -24,7 +24,7 @@ export default function Services() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ ...springEnter, delay: 0.05 }}
         >
-          <h1 className="text-5xl md:text-7xl font-bold mb-8">Van <span className="text-brand-accent">idee</span> tot impact.</h1>
+          <h1 className="text-5xl md:text-7xl font-bold mb-8">Van <span className="text-brand-deep">idee</span> tot impact.</h1>
           <p className="text-xl text-gray-600 leading-relaxed">
             WE THE CROWD helpt op verschillende manieren. Geen standaard lijstjes, maar gerichte ondersteuning waar het telt.
           </p>
@@ -34,8 +34,8 @@ export default function Services() {
 
         <ServiceFlow />
 
-        <div className="bg-brand-accent text-white p-12 md:p-20 rounded-[3rem] text-center">
-          <h2 className="text-4xl md:text-5xl font-bold mb-8">Klaar om jouw event naar een hoger niveau te tillen?</h2>
+        <div className="bg-brand-accent text-black p-12 md:p-20 rounded-[3rem] text-center">
+          <h2 className="text-4xl md:text-5xl font-bold mb-8">Staat er een event op de planning?</h2>
           <motion.div
             whileHover={{ scale: 1.02 }}
             whileTap={{ scale: 0.99 }}
@@ -44,7 +44,7 @@ export default function Services() {
           >
             <Link
               to="/contact"
-              className="inline-flex items-center gap-3 px-10 py-5 bg-white text-brand-accent rounded-full font-bold text-xl hover:brightness-95 transition-colors"
+              className="inline-flex items-center gap-3 px-10 py-5 bg-white text-brand-deep rounded-full font-bold text-xl hover:brightness-95 transition-colors"
             >
               Bespreek jouw event
               <ArrowRight className="w-6 h-6" />

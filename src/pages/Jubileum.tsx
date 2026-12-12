@@ -29,7 +29,7 @@ export default function Jubileum() {
           >
             <Link
               to="/dit-doe-ik-graag"
-              className="inline-flex items-center gap-3 px-10 py-4 bg-brand-accent text-white rounded-full font-bold hover:brightness-90 transition-colors"
+              className="inline-flex items-center gap-3 px-10 py-4 bg-brand-accent text-black rounded-full font-bold hover:brightness-90 transition-colors"
             >
               {jubileum.onderaan.link}
               <ArrowRight className="w-5 h-5" />

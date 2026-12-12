@@ -19,15 +19,14 @@ function MarqueeLine({ text, duration, reverse = false, highlightWord }: Marquee
         <>
           {parts.map((part, i) => (
             part.toLowerCase() === highlightWord.toLowerCase()
-              ? <span key={i} className="text-brand-accent">{part}</span>
+              ? <span key={i} className="text-brand-deep">{part}</span>
               : part
           ))}
-          {" • "}
         </>
       );
     }
 
-    return `${text} • `;
+    return text;
   };
 
   return (
@@ -43,7 +42,7 @@ function MarqueeLine({ text, duration, reverse = false, highlightWord }: Marquee
         className="flex text-[16vw] md:text-[7vw] font-bold uppercase tracking-tighter text-gray-900 leading-none"
       >
         {[...Array(10)].map((_, i) => (
-          <span key={i} className="inline-block px-4">
+          <span key={i} className="inline-block px-[0.4em]">
             {renderContent(i)}
           </span>
         ))}
@@ -74,7 +73,7 @@ export function HeroCopy() {
       >
         <Link
           to="/projecten"
-          className="px-8 py-3.5 bg-brand-accent text-white rounded-full font-bold flex items-center justify-center gap-2 hover:brightness-90 transition-colors group text-sm"
+          className="px-8 py-3.5 bg-brand-accent text-black rounded-full font-bold flex items-center justify-center gap-2 hover:brightness-90 transition-colors group text-sm"
         >
           Bekijk alle projecten
           <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
