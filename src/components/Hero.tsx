@@ -19,7 +19,7 @@ function MarqueeLine({ text, duration, reverse = false, highlightWord }: Marquee
         <>
           {parts.map((part, i) => (
             part.toLowerCase() === highlightWord.toLowerCase()
-              ? <span key={i} className="text-brand-deep">{part}</span>
+              ? <span key={i} className="text-brand-title">{part}</span>
               : part
           ))}
         </>

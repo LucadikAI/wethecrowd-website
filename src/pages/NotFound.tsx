@@ -25,7 +25,7 @@ export default function NotFound() {
       <div className="container mx-auto px-6">
         <div className="max-w-3xl">
           <h1 className="text-5xl md:text-7xl font-bold mb-8 leading-tight">
-            Deze pagina is <span className="text-brand-deep">van het podium</span> gehaald.
+            Deze pagina is <span className="text-brand-title">van het podium</span> gehaald.
           </h1>
           <p className="text-xl text-gray-600 leading-relaxed mb-12">
             De pagina die jullie zoeken bestaat niet of is verplaatst. Vanaf hier
@@ -37,7 +37,7 @@ export default function NotFound() {
               <li key={suggestie.to}>
                 <Link
                   to={suggestie.to}
-                  className="group inline-flex items-center gap-3 text-xl font-bold hover:text-brand-deep transition-colors"
+                  className="group inline-flex items-center gap-3 text-xl font-bold hover:text-brand-ink transition-colors"
                 >
                   {suggestie.label}
                   <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />

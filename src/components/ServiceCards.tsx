@@ -310,11 +310,11 @@ export default function ServiceCards() {
         className="flex flex-col items-center gap-2 px-[6vw] text-center"
       >
         <h2 className="text-[length:clamp(40px,5.6vw,76px)] leading-none tracking-[-0.03em]">
-          Dit doe ik <span className="text-brand-deep">graag</span>
+          Dit doe ik <span className="text-brand-title">graag</span>
         </h2>
         <Link
           to={SERVICES_PATH}
-          className="group inline-flex min-h-11 items-center gap-2 text-[15px] font-bold text-brand-deep"
+          className="group inline-flex min-h-11 items-center gap-2 text-[15px] font-bold text-brand-ink"
         >
           Bekijk alle diensten
           <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
@@ -415,7 +415,7 @@ export default function ServiceCards() {
                           className="absolute inset-0 h-full w-full object-cover motion-safe:transition-transform motion-safe:duration-700 motion-safe:group-hover:scale-[1.04]"
                         />
                       ) : (
-                        <div className="absolute inset-0 grid place-items-center bg-brand-deep text-[13px] font-semibold uppercase tracking-[0.08em] text-white/80">
+                        <div className="absolute inset-0 grid place-items-center bg-brand-ink text-[13px] font-semibold uppercase tracking-[0.08em] text-white/80">
                           foto volgt
                         </div>
                       )}

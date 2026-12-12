@@ -242,7 +242,7 @@ export default function ServiceBlocks() {
                   <Link
                     to="/contact"
                     className={`inline-flex items-center gap-2 self-start font-bold outline-offset-4 focus-visible:outline-3 focus-visible:outline-brand-accent ${
-                      ice ? "text-brand-deep" : "text-brand-deep"
+                      ice ? "text-brand-ink" : "text-brand-ink"
                     }`}
                   >
                     Bespreek jouw event

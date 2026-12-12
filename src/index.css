@@ -15,6 +15,12 @@
   --color-brand-glacier: #8dd2f8;
   --color-brand-frost: #e0f4fd;
   --color-brand-ice: #f0faff;
+
+  /* Logoblauw (#19a6f6) is op wit te licht voor tekst (2,6:1). Deze twee hebben
+     dezelfde tint als het logo, net zo donker als nodig (Unvibe 12/12/2026):
+     title voor grote koppen en woorden (3:1), ink voor gewone tekst en links (4,5:1). */
+  --color-brand-title: #0e9bee;
+  --color-brand-ink: #0b7cbe;
 }
 
 @layer base {

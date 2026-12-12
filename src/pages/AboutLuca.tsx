@@ -547,7 +547,7 @@ export default function AboutLuca() {
                       style={{
                         backfaceVisibility: 'hidden',
                         transform: 'rotateY(180deg)',
-                        background: '#0b6fb0',
+                        background: '#0b7cbe',
                       }}
                     >
                       <p className="relative z-10 text-sm font-semibold uppercase tracking-[0.14em] text-white/85 leading-relaxed mb-5">

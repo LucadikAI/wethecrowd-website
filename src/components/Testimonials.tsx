@@ -198,7 +198,7 @@ export default function Testimonials({ showTitle = true, desktopLayout = 'grid' 
 
   const MarqueeCard = ({ t }: { t: typeof testimonials[0] }) => (
     <div className="w-[280px] md:w-[320px] shrink-0 bg-gray-50 p-6 rounded-3xl flex flex-col relative">
-      <Quote className="absolute top-5 right-5 w-6 h-6 text-brand-deep opacity-10" />
+      <Quote className="absolute top-5 right-5 w-6 h-6 text-brand-ink opacity-10" />
       <div className="flex items-center gap-3 mb-5">
         <div className="w-10 h-10 rounded-full overflow-hidden shadow-sm shrink-0">
           {t.image ? (
@@ -212,7 +212,7 @@ export default function Testimonials({ showTitle = true, desktopLayout = 'grid' 
         <div>
           {t.linkedin ? (
             <a href={t.linkedin} target="_blank" rel="noopener noreferrer" className="group inline-block py-3.5 -my-3.5">
-              <h4 className="font-bold text-sm leading-tight group-hover:underline group-hover:text-brand-deep transition-colors">{t.name}</h4>
+              <h4 className="font-bold text-sm leading-tight group-hover:underline group-hover:text-brand-ink transition-colors">{t.name}</h4>
             </a>
           ) : (
             <h4 className="font-bold text-sm leading-tight">{t.name}</h4>
@@ -249,7 +249,7 @@ export default function Testimonials({ showTitle = true, desktopLayout = 'grid' 
               viewport={{ once: true, margin: "0px 0px 120px 0px" }}
               transition={{ type: "spring", stiffness: 200, damping: 20 }}
             >
-              <h2 className="text-4xl md:text-5xl font-bold">Wat anderen zeggen over de energie van <span className="text-brand-deep">WE</span> THE CROWD</h2>
+              <h2 className="text-4xl md:text-5xl font-bold">Wat anderen zeggen over de energie van <span className="text-brand-title">WE</span> THE CROWD</h2>
             </motion.div>
           </div>
         )}
@@ -359,7 +359,7 @@ function RisingCard({ t, index, hoveredId, setHoveredId, prefersReducedMotion, r
         hoveredId !== null && hoveredId !== t.id ? "opacity-40 blur-[2px] scale-95" : "opacity-100 scale-100"
       } ${hoveredId === t.id ? "scale-105 shadow-xl z-10 bg-white" : ""}`}
     >
-      <Quote className="absolute top-6 right-6 w-8 h-8 text-brand-deep opacity-10" />
+      <Quote className="absolute top-6 right-6 w-8 h-8 text-brand-ink opacity-10" />
       <div className="flex items-center gap-3 mb-6">
         <div className="w-12 h-12 rounded-full overflow-hidden shadow-sm shrink-0">
           {t.image ? (
@@ -373,7 +373,7 @@ function RisingCard({ t, index, hoveredId, setHoveredId, prefersReducedMotion, r
         <div>
           {t.linkedin ? (
             <a href={t.linkedin} target="_blank" rel="noopener noreferrer" className="group/name inline-block py-3.5 -my-3.5">
-              <h4 className="font-bold text-sm leading-tight group-hover/name:underline group-hover/name:text-brand-deep transition-colors">{t.name}</h4>
+              <h4 className="font-bold text-sm leading-tight group-hover/name:underline group-hover/name:text-brand-ink transition-colors">{t.name}</h4>
             </a>
           ) : (
             <h4 className="font-bold text-sm leading-tight">{t.name}</h4>

@@ -51,7 +51,7 @@ export default function Contact() {
                 </div>
                 <div>
                   <p className="text-sm text-gray-500 font-bold uppercase tracking-widest">Email</p>
-                  <a href="mailto:luca@wethecrowd.nl" className="text-xl font-bold hover:text-brand-deep transition-colors">luca@wethecrowd.nl</a>
+                  <a href="mailto:luca@wethecrowd.nl" className="text-xl font-bold hover:text-brand-ink transition-colors">luca@wethecrowd.nl</a>
                 </div>
               </div>
               <div className="flex items-center gap-6 group">
@@ -60,7 +60,7 @@ export default function Contact() {
                 </div>
                 <div>
                   <p className="text-sm text-gray-500 font-bold uppercase tracking-widest">Telefoon</p>
-                  <a href="tel:+31646964338" className="text-xl font-bold hover:text-brand-deep transition-colors">+31 6 46 96 43 38</a>
+                  <a href="tel:+31646964338" className="text-xl font-bold hover:text-brand-ink transition-colors">+31 6 46 96 43 38</a>
                 </div>
               </div>
               <div className="flex items-center gap-6 group">
@@ -69,12 +69,12 @@ export default function Contact() {
                 </div>
                 <div>
                   <p className="text-sm text-gray-500 font-bold uppercase tracking-widest">LinkedIn</p>
-                  <a href="https://www.linkedin.com/in/luca-dik-78390b1b5/" target="_blank" rel="noopener noreferrer" className="text-xl font-bold hover:text-brand-deep transition-colors">Luca Dik</a>
+                  <a href="https://www.linkedin.com/in/luca-dik-78390b1b5/" target="_blank" rel="noopener noreferrer" className="text-xl font-bold hover:text-brand-ink transition-colors">Luca Dik</a>
                 </div>
               </div>
             </div>
 
-            <p className="mt-12 text-brand-deep font-bold text-lg">
+            <p className="mt-12 text-brand-ink font-bold text-lg">
               Ik reageer binnen 24 uur.
             </p>
           </div>
@@ -88,7 +88,7 @@ export default function Contact() {
           >
             {status === "success" ? (
               <div className="flex flex-col items-center justify-center py-16 text-center gap-6">
-                <CircleCheck className="w-16 h-16 text-brand-deep" />
+                <CircleCheck className="w-16 h-16 text-brand-title" />
                 <h3 className="text-2xl font-bold">Bericht verzonden!</h3>
                 <p className="text-gray-500">Ik neem zo snel mogelijk contact met je op. Tot snel!</p>
               </div>

@@ -118,7 +118,7 @@ function OnthuldPaneel() {
               href={jubileum.site}
               target="_blank"
               rel="noopener noreferrer"
-              className="group inline-flex items-center gap-3 rounded-full bg-white px-6 py-3.5 text-sm font-bold text-brand-deep shadow-xl transition-colors hover:brightness-95"
+              className="group inline-flex items-center gap-3 rounded-full bg-white px-6 py-3.5 text-sm font-bold text-brand-ink shadow-xl transition-colors hover:brightness-95"
             >
               <span>{jubileum.paneel.knop}</span>
               <ExternalLink

@@ -57,7 +57,7 @@ export default function Navbar() {
               <Link
                 key={link.path}
                 to={link.path}
-                className={`text-sm font-semibold hover:text-brand-deep transition-colors ${location.pathname === link.path ? "text-brand-deep" : "text-gray-600"}`}
+                className={`text-sm font-semibold hover:text-brand-ink transition-colors ${location.pathname === link.path ? "text-brand-ink" : "text-gray-600"}`}
               >
                 {link.name}
               </Link>
@@ -85,7 +85,7 @@ export default function Navbar() {
               <Link
                 key={link.path}
                 to={link.path}
-                className="text-2xl font-bold hover:text-brand-deep transition-colors"
+                className="text-2xl font-bold hover:text-brand-ink transition-colors"
               >
                 {link.name}
               </Link>

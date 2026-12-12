@@ -52,7 +52,7 @@ export default function Projects() {
                             referrerPolicy="no-referrer"
                           />
                           <div className="absolute inset-0 bg-brand-accent/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
-                            <div className="w-16 h-16 rounded-full bg-white text-brand-deep flex items-center justify-center scale-75 group-hover:scale-100 transition-transform duration-500 shadow-xl">
+                            <div className="w-16 h-16 rounded-full bg-white text-brand-ink flex items-center justify-center scale-75 group-hover:scale-100 transition-transform duration-500 shadow-xl">
                               <ExternalLink className="w-6 h-6" />
                             </div>
                           </div>
@@ -62,9 +62,9 @@ export default function Projects() {
                         </div>
                       </Link>
                       <div className="space-y-1">
-                        <p className="text-sm font-bold text-brand-deep uppercase tracking-wider">{project.role}</p>
+                        <p className="text-sm font-bold text-brand-ink uppercase tracking-wider">{project.role}</p>
                         <p className="text-xs text-gray-500 uppercase tracking-wider font-medium">Opdrachtgever: {project.client}</p>
-                        <Link to={`/projecten/${project.slug}`} className="hover:text-brand-deep transition-colors">
+                        <Link to={`/projecten/${project.slug}`} className="hover:text-brand-ink transition-colors">
                           <h3 className="text-2xl font-bold pt-1">{project.title}</h3>
                         </Link>
                         <p className="text-gray-600 italic">{project.impact}</p>

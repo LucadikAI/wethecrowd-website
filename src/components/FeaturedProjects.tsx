@@ -92,7 +92,7 @@ export default function FeaturedProjects() {
           >
             <Link
               to="/projecten"
-              className="text-brand-deep font-bold flex min-h-11 items-center gap-2 group"
+              className="text-brand-ink font-bold flex min-h-11 items-center gap-2 group"
             >
               Bekijk alle projecten
               <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
